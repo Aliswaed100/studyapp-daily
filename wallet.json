@@ -8,14 +8,14 @@
     "dropThresholdPct": 0.0
   },
   "cash": 0.0,
-  "sp500Value": 4578.99,
+  "sp500Value": 4600.2,
   "units": 0.6586227411287469,
   "invested": 5000.0,
-  "totalValue": 4578.99,
-  "profitLoss": -421.01,
-  "lastTradeDate": "2026-12-15",
-  "lastIndex": 6952.3701171875,
-  "lastRunDate": "2026-12-15",
+  "totalValue": 4600.2,
+  "profitLoss": -399.8,
+  "lastTradeDate": "2026-12-14",
+  "lastIndex": 6984.580078125,
+  "lastRunDate": "2026-12-16",
   "history": [
     {
       "date": "2026-07-07",
@@ -1269,6 +1269,17 @@
       "cash": 0.0,
       "sp500Value": 4578.99,
       "totalValue": 4578.99,
+      "source": "yahoo"
+    },
+    {
+      "date": "2026-12-14",
+      "index": 6984.580078125,
+      "changePct": 0.46,
+      "action": "hold-empty",
+      "boughtILS": 0.0,
+      "cash": 0.0,
+      "sp500Value": 4600.2,
+      "totalValue": 4600.2,
       "source": "yahoo"
     }
   ]
