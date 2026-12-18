@@ -1,21 +1,21 @@
 # 📈 My S&P 500 Wallet
 
-_Last updated **2026-12-17** (runs daily ~03:00 Israel time)._
+_Last updated **2026-12-18** (runs daily ~03:00 Israel time)._
 
 ## Today's market
 
 | S&P 500 close | Trade date | Daily change | Source |
 |---|---|---|---|
-| **6,974.08** | 2026-12-16 | -0.15% | yahoo |
+| **7,196.60** | 2026-12-17 | +3.19% | yahoo |
 
 ## My two balances
 
 | Balance | Amount |
 |---|---|
 | 💵 **Cash** | **₪0.00** |
-| 📊 **S&P 500 Value** | **₪4,593.29** |
-| 💰 Total wallet | ₪4,593.29 |
-| 🔴 Profit / loss | ₪-406.71 (-8.13%) |
+| 📊 **S&P 500 Value** | **₪4,739.84** |
+| 💰 Total wallet | ₪4,739.84 |
+| 🔴 Profit / loss | ₪-260.16 (-5.20%) |
 
 _(Starting capital: ₪5,000.00. Invested into the S&P 500 so far: ₪5,000.00.)_
 
